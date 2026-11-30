@@ -31,9 +31,14 @@ joystick se configuram em "Input Devices" (`SINPU`, `SKEYB`, `SJOYS`) e ficam no
 as salas apagadas por gatilho somem com os objetos e voltam clareando (luz por célula). Regras
 em `docs/superpowers/specs/2026-11-07-m14-acabamento-design.md`.
 
+**M16: desenho das camadas.** Cada vista desenha a sua camada e, pelos buracos das
+células, as de trás escurecidas e menores, como o original; a troca de camada do Jake ganha
+a transição da vista. Regras em `docs/superpowers/specs/2026-11-07-m16-camadas-design.md`.
+
 **M13: auditoria da campanha.** `ohtool audit --god --reach`: das 65 missões solo, 64
-vencem (a D_M_010 não: antídoto sem veneno, como no original). Corrigidos os teletransportes
-entre camadas e a placa da saída. Tabela em [`docs/campanha.md`](docs/campanha.md).
+venciam então (a D_M_010 ficava sem veneno; com a poça `OPO` e a correção da `I_M_109`,
+na M17, as 65 vencem). Corrigidos os teletransportes entre camadas e a placa da saída.
+Tabela em [`docs/campanha.md`](docs/campanha.md).
 
 **M12: as cores dos sprites** pelas tabelas do `DLS.TBL` (piscar dos jogadores, Camaleão,
 pulsos de robôs, geradores e minas).
@@ -74,9 +79,10 @@ Etapas anteriores: M4 a `T_J_001` de ponta a ponta, com a pistola e o som posici
 formatos (`openhunted-formats` lê o CD, pasta ou `.iso`; [`docs/formats/`](docs/formats/README.md));
 M2 visualizador; M3a o Jake corre e pula; M3b objetos sólidos e presença por modo.
 
-Ainda não há: o equilíbrio na beirada (162/163), os passos e demais sons por quadro do Jake e
-do cenário, o zumbido das minas, tesouros e segredos e a navegação das telas pelo joystick.
-Os obstáculos `OPO` (gotas, bloco que cai, portão) ainda não agem.
+Ainda não há: o equilíbrio na beirada (162/163) e as caixas de colisão `JK_EXTND` e
+`JK_COLPS` do Jake, os sons do cenário (como o zumbido das minas), a contagem de segredos
+achados e a navegação das telas pelo joystick. O que cada área da auditoria deixou em aberto
+está nos relatórios de [`docs/auditoria/`](docs/auditoria/README.md).
 
 O design e os planos estão em [`docs/superpowers/`](docs/superpowers/); as notas de engenharia
 reversa, em [`docs/re/`](docs/re/).
